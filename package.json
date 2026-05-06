@@ -36,7 +36,7 @@
     "imgbb-uploader": "^1.3.1",
     "jimp": "^0.16.1",
     "jsdom": "^16.4.0",
-    "link-preview-js": "2.1.13",
+    "link-preview-js": "4.0.1",
     "moment-timezone": "^0.5.34",
     "mumaker": "^1.0.0",
     "multistream": "^2.1.0",
